@@ -47,6 +47,10 @@ yash.status(); // "🌱 Growing every single day"
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=timeGradient&height=3&section=header" width="100%"/>
 
+### Featured project
+
+[TabMind](https://tabmind-by-yash.vercel.app/) groups browser tabs by topic and searches across windows. It runs locally in Chrome, Edge and Brave. [Explore the source on GitHub](https://github.com/yashcodesit/TabMind).
+
 ### 📌 Current Focus
 
 <div align="center">
